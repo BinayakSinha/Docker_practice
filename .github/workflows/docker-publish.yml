@@ -6,7 +6,8 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: ${{ github.repository }} # This uses your 'username/repo-name'
+  # Change this line to be strictly lowercase
+  IMAGE_NAME: binayaksinha/docker_practice
 
 jobs:
   build-and-push:
